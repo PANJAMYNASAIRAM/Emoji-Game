@@ -1,3 +1,97 @@
+
+##Project Description
+
+The Emoji Game App is an interactive and fun React-based game where users test their memory skills by clicking on unique emojis without repeating any selection. The objective of the game is simple: click on each emoji only once. If a user clicks the same emoji more than once, the game ends.
+
+This project is designed to demonstrate how React can be used to build interactive games with dynamic state updates, event handling, and conditional rendering.
+
+At the start of the game, all emojis are displayed in a random order. Each time a user clicks an emoji, the emojis are shuffled again to increase the difficulty level. The player must remember which emojis have already been clicked while selecting new ones.
+
+The application keeps track of the current score and updates the top score whenever a new high score is achieved. If the player successfully clicks all emojis without repetition, they win the game. Otherwise, the game resets when a duplicate emoji is clicked.
+
+The project uses a component-based architecture, making it scalable and maintainable. It reflects real-world game logic implementation using React concepts such as state management, props, list rendering, and event-driven updates. 
+
+##Features
+
+🎮 Interactive Gameplay
+Click emojis without repeating selections.
+
+🔀 Shuffle Mechanism
+Emojis shuffle after every click to increase difficulty.
+
+📊 Score Tracking
+Displays current score and top score.
+
+❌ Game Over Logic
+Game resets if an emoji is clicked twice.
+
+🏆 Winning Condition
+Win when all emojis are clicked without repetition.
+
+⚡ Real-time UI Updates
+Instant feedback on every action.
+
+🧩 Component-Based Structure
+Organized and reusable components.
+
+##Technologies Used
+
+React JS
+
+JavaScript (ES6+)
+
+HTML5
+
+CSS3
+
+JSX
+
+Functional / Class Components 
+
+##Installation Steps
+
+1. Clone the repository git clone https://github.com/PANJAMYNASAIRAM/Emoji-Game.git
+2. Go to project folder "cd Emoji-Game"
+3. Install dependencies "npm install"
+4. Start the project "npm start"
+
+##Live Demo
+
+https://PANJAMYNASAIRAM.github.io/Emoji-Game
+
+
+##How It Works
+
+The app loads with a list of emojis.
+
+All emojis are displayed in a random order.
+
+User clicks an emoji:
+
+If it is clicked for the first time:
+
+Score increases ✅
+
+Emojis shuffle 🔀
+
+If it is clicked again:
+
+Game ends ❌
+
+Score resets
+
+The app tracks:
+
+Current Score
+
+Top Score
+
+If the user clicks all emojis without repetition:
+
+🎉 User wins the game 
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
