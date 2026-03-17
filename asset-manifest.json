@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Emoji-Game/static/css/main.e34fda30.css",
+    "main.js": "/Emoji-Game/static/js/main.ea16da5a.js",
+    "static/js/453.748f0b99.chunk.js": "/Emoji-Game/static/js/453.748f0b99.chunk.js",
+    "index.html": "/Emoji-Game/index.html",
+    "main.e34fda30.css.map": "/Emoji-Game/static/css/main.e34fda30.css.map",
+    "main.ea16da5a.js.map": "/Emoji-Game/static/js/main.ea16da5a.js.map",
+    "453.748f0b99.chunk.js.map": "/Emoji-Game/static/js/453.748f0b99.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e34fda30.css",
+    "static/js/main.ea16da5a.js"
+  ]
+}
